@@ -16,12 +16,18 @@ Given an $n \times n$ integer matrix `matrix`, return *`true` if the matrix is v
 ## Examples
 
 ### Example 1
+
+![example_1](https://assets.leetcode.com/uploads/2021/12/21/example1drawio.png)
+
 **Input:** `matrix = [[1,2,3],[3,1,2],[2,3,1]]`  
 **Output:** `true`  
 **Explanation:** In this case, $n = 3$, and every row and column contains the numbers 1, 2, and 3.  
 Hence, we return true.
 
 ### Example 2
+
+![example_2](https://assets.leetcode.com/uploads/2021/12/21/example2drawio.png)
+
 **Input:** `matrix = [[1,1,1],[1,2,3],[1,2,3]]`  
 **Output:** `false`  
 **Explanation:** In this case, $n = 3$, but the first row and the first column do not contain the numbers 2 or 3.  
